@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_templates",
+  "version": "1.0.0",
+  "documented_at": "2026-12-01T02:21:03Z",
+  "description": "Sparrow web stack: Mustache templates over a pluggable data source",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "mustache",
+    "templates",
+    "html",
+    "web"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "0ae415dade34b1ae5e9a932459a958f530fa3a49",
+    "subdir": "sparrow_templates/"
+  },
+  "dependencies": [
+    {
+      "crate": "sparrow_core",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_json",
+      "version": "~1.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.Templates",
+      "id": "cbb1d36eb1e2cd29",
+      "file": "sparrow-templates.json"
+    },
+    {
+      "name": "Sparrow.Templates.Bindings",
+      "id": "1ade94557a042980",
+      "file": "sparrow-templates-bindings.json"
+    },
+    {
+      "name": "Sparrow.Templates.Json_Data",
+      "id": "50d93b32a250e70f",
+      "file": "sparrow-templates-json_data.json"
+    },
+    {
+      "name": "Sparrow_Templates_Config",
+      "id": "2720575d3c00735e",
+      "file": "sparrow_templates_config.json"
+    }
+  ]
+}
