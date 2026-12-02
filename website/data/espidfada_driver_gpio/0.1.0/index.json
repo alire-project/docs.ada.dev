@@ -1,0 +1,41 @@
+{
+  "schema_version": "1",
+  "crate": "espidfada_driver_gpio",
+  "version": "0.1.0",
+  "documented_at": "2026-12-02T02:21:35Z",
+  "description": "ESP-IDF/Ada: GPIO driver bindings",
+  "long_description": "Ada bindings for the ESP-IDF general-purpose input/output (GPIO) driver\n(`esp_driver_gpio`).\n\nProvides pin configuration, digital input and output, and GPIO interrupt handling.\n",
+  "authors": [
+    "Vadim Godunko"
+  ],
+  "licenses": [
+    "Apache-2.0 WITH LLVM-exception"
+  ],
+  "tags": [
+    "a0b",
+    "embedded",
+    "esp",
+    "esp32",
+    "espidf",
+    "gpio"
+  ],
+  "website": "https://github.com/godunko/espidfada_driver_gpio",
+  "repository": {
+    "url": "https://github.com/godunko/espidfada_driver_gpio",
+    "host": "github",
+    "commit": "e6e78ae73f0ebe174c055e1a18228028c6caee0a"
+  },
+  "dependencies": [
+    {
+      "crate": "espidfada",
+      "version": "^0.3.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "ESPIDF.Driver.GPIO",
+      "id": "1d7b3ad20c1affd2",
+      "file": "espidf-driver-gpio.json"
+    }
+  ]
+}
