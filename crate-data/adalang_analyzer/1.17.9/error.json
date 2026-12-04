@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "adalang_analyzer",
+  "version": "1.17.9",
+  "failed_at": "2026-12-03T02:18:52Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}

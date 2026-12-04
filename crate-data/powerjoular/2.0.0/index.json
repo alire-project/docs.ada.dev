@@ -1,0 +1,98 @@
+{
+  "schema_version": "1",
+  "crate": "powerjoular",
+  "version": "2.0.0",
+  "documented_at": "2026-12-04T02:16:29Z",
+  "description": "Monitor the power consumption of platforms, processes and applications",
+  "long_description": "PowerJoular monitors, in real time, the power consumption of hardware components (CPU, GPU), processes and applications, on Linux, macOS, Windows and FreeBSD.\nIt follows one process or one whole application, and exports power values to the terminal, to CSV files, and to a shared memory ring buffer.\n",
+  "authors": [
+    "Adel Noureddine"
+  ],
+  "licenses": [
+    "GPL-3.0-only"
+  ],
+  "tags": [
+    "linux",
+    "windows",
+    "macos",
+    "freebsd",
+    "power",
+    "energy",
+    "cpu",
+    "gpu",
+    "monitoring"
+  ],
+  "website": "https://www.noureddine.org/research/joular/powerjoular",
+  "repository": {
+    "url": "https://github.com/joular/powerjoular",
+    "host": "github",
+    "commit": "109d5550430f63e0cb1d0ce5a55084dc186abc23"
+  },
+  "dependencies": [
+    {
+      "crate": "cpuload",
+      "version": "~0.1.0"
+    },
+    {
+      "crate": "joularcore",
+      "version": "~0.1.1"
+    }
+  ],
+  "units": [
+    {
+      "name": "PowerJoular",
+      "id": "c64dcf7f77d31743",
+      "file": "powerjoular.json"
+    },
+    {
+      "name": "PowerJoular.CSV",
+      "id": "58be952eb494438b",
+      "file": "powerjoular-csv.json"
+    },
+    {
+      "name": "PowerJoular.Formatting",
+      "id": "1282b3d080f04706",
+      "file": "powerjoular-formatting.json"
+    },
+    {
+      "name": "PowerJoular.Help",
+      "id": "b18e464d352ee90d",
+      "file": "powerjoular-help.json"
+    },
+    {
+      "name": "PowerJoular.Monitor",
+      "id": "d02ccaf753ef55b7",
+      "file": "powerjoular-monitor.json"
+    },
+    {
+      "name": "PowerJoular.Options",
+      "id": "b0880df044d7def5",
+      "file": "powerjoular-options.json"
+    },
+    {
+      "name": "PowerJoular.Platform",
+      "id": "a8693d3ae8fd470d",
+      "file": "powerjoular-platform.json"
+    },
+    {
+      "name": "PowerJoular.Ring_Buffer",
+      "id": "a89a98ed0c4cdf4b",
+      "file": "powerjoular-ring_buffer.json"
+    },
+    {
+      "name": "PowerJoular.Stop",
+      "id": "10adb7e16298c757",
+      "file": "powerjoular-stop.json"
+    },
+    {
+      "name": "PowerJoular.Terminal",
+      "id": "3056c8f84d2e2bff",
+      "file": "powerjoular-terminal.json"
+    },
+    {
+      "name": "PowerJoular.Virtual_Machine",
+      "id": "801c04d80b1322d6",
+      "file": "powerjoular-virtual_machine.json"
+    }
+  ]
+}
