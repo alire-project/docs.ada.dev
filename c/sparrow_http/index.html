@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sparrow_http — Ada/SPARK Documentation</title>
+  <meta name="description" content="Sparrow web stack: non-blocking HTTP/1.1 and HTTPS server and router">
+  <meta name="keywords" content="Ada, SPARK, Alire, sparrow_http, http, server, web, epoll, Sparrow_Http_Config">
+  <link rel="stylesheet" href="https://alire-project.github.io/docs.ada.dev/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "sparrow_http",
+"version": "1.0.0",  "description": "Sparrow web stack: non-blocking HTTP/1.1 and HTTPS server and router",
+  "programmingLanguage": ["Ada", "SPARK"],
+  "url": "https://alire-project.github.io/docs.ada.dev/sparrow_http/",
+  "codeRepository": "https://github.com/michael-hardeman/sparrow"
+  ,"author": [{"@type": "Person", "name": "Michael Hardeman"}]
+  ,"license": "MIT"
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a class="site-logo" href="https://alire-project.github.io/docs.ada.dev/">Ada/SPARK Docs</a>
+<ol class="breadcrumb">
+  <li><a href="https://alire-project.github.io/docs.ada.dev/">Registry</a></li>
+  <li><a href="https://alire-project.github.io/docs.ada.dev/c/">Crates</a></li>
+  <li aria-current="page">sparrow_http</li>
+</ol>
+    </nav>
+  </header>
+
+  <main class="site-main">
+<div class="page-crate">
+
+  <div class="crate-header">
+    <h1>sparrow_http</h1>
+    <span class="version-tag">1.0.0</span>
+  </div>
+
+  <!-- Version comparison modal -->
+  <div id="compare-modal" class="modal" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Compare Versions</h2>
+        <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="compare-selectors">
+          <div class="compare-select-group">
+            <label for="compare-from">From:</label>
+            <select id="compare-from">
+              <option value="1.0.0">1.0.0</option>
+            </select>
+          </div>
+          <span class="compare-arrow">→</span>
+          <div class="compare-select-group">
+            <label for="compare-to">To:</label>
+            <select id="compare-to">
+              <option value="1.0.0" selected>1.0.0</option>
+            </select>
+          </div>
+          <button id="run-compare" class="btn-primary">Compare</button>
+        </div>
+        <div id="compare-results" class="compare-results">
+          <p class="compare-hint">Select versions and click Compare to see API changes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="crate-description">Sparrow web stack: non-blocking HTTP/1.1 and HTTPS server and router</p>
+
+
+  <dl class="meta-list">
+    <dt>Authors</dt>
+    <dd>Michael Hardeman</dd>
+
+    <dt>License</dt>
+    <dd>MIT</dd>
+
+    <dt>Repository</dt>
+    <dd id="meta-repo"><a href="https://github.com/michael-hardeman/sparrow">https://github.com/michael-hardeman/sparrow</a></dd>
+
+    <dt>Tags</dt>
+    <dd><span class="tag">http</span><span class="tag">server</span><span class="tag">web</span><span class="tag">epoll</span></dd>
+  </dl>
+
+  <section id="deps-section" class="deps-section">
+    <h2>Dependencies</h2>
+    <ul class="dep-list">
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_core/">sparrow_core</a>
+        <span class="dep-version">~1.0.0</span>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_crypto/">sparrow_crypto</a>
+        <span class="dep-version">~1.0.0</span>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_io/">sparrow_io</a>
+        <span class="dep-version">~1.0.0</span>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_json/">sparrow_json</a>
+        <span class="dep-version">~1.0.0</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="units-section" class="units-section">
+    <h2>API Units</h2>
+    <ul class="unit-list">
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http/">Sparrow.Http</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-bodies/">Sparrow.Http.Bodies</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-compression/">Sparrow.Http.Compression</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-cors/">Sparrow.Http.Cors</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-event_streams/">Sparrow.Http.Event_Streams</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-frames/">Sparrow.Http.Frames</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-health/">Sparrow.Http.Health</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-hpack/">Sparrow.Http.Hpack</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-hpack_tables/">Sparrow.Http.Hpack_Tables</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-http_2/">Sparrow.Http.Http_2</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-limits/">Sparrow.Http.Limits</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-log/">Sparrow.Http.Log</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-multipart/">Sparrow.Http.Multipart</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-multipart_scanning/">Sparrow.Http.Multipart_Scanning</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-parser/">Sparrow.Http.Parser</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-ranges/">Sparrow.Http.Ranges</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-requests/">Sparrow.Http.Requests</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-responses/">Sparrow.Http.Responses</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-route_patterns/">Sparrow.Http.Route_Patterns</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-routers/">Sparrow.Http.Routers</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-servers/">Sparrow.Http.Servers</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-session_envelope/">Sparrow.Http.Session_Envelope</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-sessions/">Sparrow.Http.Sessions</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-spans/">Sparrow.Http.Spans</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-static/">Sparrow.Http.Static</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-static-routes/">Sparrow.Http.Static.Routes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-streams/">Sparrow.Http.Streams</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow-http-websockets/">Sparrow.Http.Websockets</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/sparrow_http/1.0.0/sparrow_http_config/">Sparrow_Http_Config</a>
+      </li>
+    </ul>
+  </section>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Documentation generated by
+      <a href="https://github.com/AdaCore/gnatdoc">gnatdoc</a>
+      from crates in the
+      <a href="https://alire.ada.dev">Alire</a> index.
+      Generated 2026-12-11.
+    </p>
+  </footer>
+
+</body>
+</html>
