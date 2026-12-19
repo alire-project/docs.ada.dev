@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_jwt",
+  "version": "1.0.0",
+  "documented_at": "2026-12-01T02:21:02Z",
+  "description": "Sparrow web stack: JSON Web Tokens (HS256, RS256, ES256, EdDSA)",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "jwt",
+    "authentication",
+    "spark"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "0ae415dade34b1ae5e9a932459a958f530fa3a49",
+    "subdir": "sparrow_jwt/"
+  },
+  "dependencies": [
+    {
+      "crate": "sparrow_core",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_crypto",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_json",
+      "version": "~1.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.Jwt",
+      "id": "edda46d67f1f48bf",
+      "file": "sparrow-jwt.json"
+    },
+    {
+      "name": "Sparrow.Jwt.Key_Sets",
+      "id": "2a49818bf0c8a02a",
+      "file": "sparrow-jwt-key_sets.json"
+    },
+    {
+      "name": "Sparrow_Jwt_Config",
+      "id": "6926bf8486554c24",
+      "file": "sparrow_jwt_config.json"
+    }
+  ]
+}

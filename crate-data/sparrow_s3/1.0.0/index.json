@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_s3",
+  "version": "1.0.0",
+  "documented_at": "2026-12-08T02:22:11Z",
+  "description": "Sparrow web stack: S3 and compatible object stores (Signature V4)",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "s3",
+    "storage",
+    "aws",
+    "minio"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "0ae415dade34b1ae5e9a932459a958f530fa3a49",
+    "subdir": "sparrow_s3/"
+  },
+  "dependencies": [
+    {
+      "crate": "sparrow_client",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_core",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_crypto",
+      "version": "~1.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.S3",
+      "id": "daff4b253f8f06a1",
+      "file": "sparrow-s3.json"
+    },
+    {
+      "name": "Sparrow.S3.Signatures",
+      "id": "b4e496ad3617176f",
+      "file": "sparrow-s3-signatures.json"
+    },
+    {
+      "name": "Sparrow_S3_Config",
+      "id": "0a5ad10518aaf0ef",
+      "file": "sparrow_s3_config.json"
+    }
+  ]
+}

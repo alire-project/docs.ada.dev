@@ -1,0 +1,1 @@
+{"schema_version":"1","crate":"swiss_micros_tools","version":"1.8.13","id":"b59066c1d00fc2dc","name":"DM_Send","qualified_name":"DM_Send","kind":"ada_package","location":{"file":"src/dm_send.ads","line":27,"column":9},"code":"package DM_Send","documentation":{"description":"-\n  @summary\n\n  @description"}}
