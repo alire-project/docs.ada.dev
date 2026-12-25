@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "lal_refactor",
+  "version": "27.0.0",
+  "failed_at": "2026-12-25T02:16:27Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}
