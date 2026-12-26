@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "crate": "aunit",
+  "version": "27.0.0",
+  "documented_at": "2026-12-25T02:15:08Z",
+  "description": "Ada unit test framework",
+  "authors": [
+    "AdaCore"
+  ],
+  "licenses": [
+    "GPL-3.0-or-later WITH GCC-exception-3.1"
+  ],
+  "tags": [
+    "unit",
+    "test",
+    "unit-test"
+  ],
+  "website": "https://github.com/AdaCore/aunit",
+  "repository": {
+    "url": "https://github.com/AdaCore/aunit",
+    "host": "github"
+  },
+  "dependencies": [],
+  "units": []
+}

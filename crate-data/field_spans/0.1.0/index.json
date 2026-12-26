@@ -1,0 +1,31 @@
+{
+  "schema_version": "1",
+  "crate": "field_spans",
+  "version": "0.1.0",
+  "documented_at": "2026-12-25T02:15:11Z",
+  "description": "Zero-copy field spans for single-line quoted delimited records",
+  "authors": [
+    "Poyesh Software"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "csv",
+    "parser",
+    "data"
+  ],
+  "website": "https://github.com/poyeshsoftware/field_spans",
+  "repository": {
+    "url": "https://github.com/poyeshsoftware/field_spans",
+    "host": "github"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Field_Spans",
+      "id": "9483db33a8b0f4b2",
+      "file": "field_spans.json"
+    }
+  ]
+}

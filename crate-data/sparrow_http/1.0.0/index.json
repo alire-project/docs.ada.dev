@@ -1,0 +1,191 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_http",
+  "version": "1.0.0",
+  "documented_at": "2026-12-01T02:21:05Z",
+  "description": "Sparrow web stack: non-blocking HTTP/1.1 and HTTPS server and router",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "http",
+    "server",
+    "web",
+    "epoll"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "0ae415dade34b1ae5e9a932459a958f530fa3a49",
+    "subdir": "sparrow_http/"
+  },
+  "dependencies": [
+    {
+      "crate": "sparrow_core",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_crypto",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_io",
+      "version": "~1.0.0"
+    },
+    {
+      "crate": "sparrow_json",
+      "version": "~1.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.Http",
+      "id": "0b9383441deb48d4",
+      "file": "sparrow-http.json"
+    },
+    {
+      "name": "Sparrow.Http.Bodies",
+      "id": "b4e2940767cac28f",
+      "file": "sparrow-http-bodies.json"
+    },
+    {
+      "name": "Sparrow.Http.Compression",
+      "id": "c1c63a4e8a35abea",
+      "file": "sparrow-http-compression.json"
+    },
+    {
+      "name": "Sparrow.Http.Cors",
+      "id": "4a737158dc483ef3",
+      "file": "sparrow-http-cors.json"
+    },
+    {
+      "name": "Sparrow.Http.Event_Streams",
+      "id": "4d87b5b603be99fd",
+      "file": "sparrow-http-event_streams.json"
+    },
+    {
+      "name": "Sparrow.Http.Frames",
+      "id": "a4919038773b6eac",
+      "file": "sparrow-http-frames.json"
+    },
+    {
+      "name": "Sparrow.Http.Health",
+      "id": "6d6f51a47f8a9137",
+      "file": "sparrow-http-health.json"
+    },
+    {
+      "name": "Sparrow.Http.Hpack",
+      "id": "19226428313df85f",
+      "file": "sparrow-http-hpack.json"
+    },
+    {
+      "name": "Sparrow.Http.Hpack_Tables",
+      "id": "f47afa0e60b7aab3",
+      "file": "sparrow-http-hpack_tables.json"
+    },
+    {
+      "name": "Sparrow.Http.Http_2",
+      "id": "a33879b1a501ea84",
+      "file": "sparrow-http-http_2.json"
+    },
+    {
+      "name": "Sparrow.Http.Limits",
+      "id": "40ac7cf0f90fe062",
+      "file": "sparrow-http-limits.json"
+    },
+    {
+      "name": "Sparrow.Http.Log",
+      "id": "b11ab6e363cb01b4",
+      "file": "sparrow-http-log.json"
+    },
+    {
+      "name": "Sparrow.Http.Multipart",
+      "id": "54a746e14aa7ddb5",
+      "file": "sparrow-http-multipart.json"
+    },
+    {
+      "name": "Sparrow.Http.Multipart_Scanning",
+      "id": "9b83f070664b7671",
+      "file": "sparrow-http-multipart_scanning.json"
+    },
+    {
+      "name": "Sparrow.Http.Parser",
+      "id": "e9328066fcb37b96",
+      "file": "sparrow-http-parser.json"
+    },
+    {
+      "name": "Sparrow.Http.Ranges",
+      "id": "7dddee1396a092e2",
+      "file": "sparrow-http-ranges.json"
+    },
+    {
+      "name": "Sparrow.Http.Requests",
+      "id": "279fb20bb9d75179",
+      "file": "sparrow-http-requests.json"
+    },
+    {
+      "name": "Sparrow.Http.Responses",
+      "id": "d63568c8b1c279d6",
+      "file": "sparrow-http-responses.json"
+    },
+    {
+      "name": "Sparrow.Http.Route_Patterns",
+      "id": "633562ead7ff9e0b",
+      "file": "sparrow-http-route_patterns.json"
+    },
+    {
+      "name": "Sparrow.Http.Routers",
+      "id": "2146db907ef60653",
+      "file": "sparrow-http-routers.json"
+    },
+    {
+      "name": "Sparrow.Http.Servers",
+      "id": "a9351a269f3f41a6",
+      "file": "sparrow-http-servers.json"
+    },
+    {
+      "name": "Sparrow.Http.Session_Envelope",
+      "id": "cc9dc4bf318e4ecc",
+      "file": "sparrow-http-session_envelope.json"
+    },
+    {
+      "name": "Sparrow.Http.Sessions",
+      "id": "3ae52835d133a55e",
+      "file": "sparrow-http-sessions.json"
+    },
+    {
+      "name": "Sparrow.Http.Spans",
+      "id": "f715de81fbb292d7",
+      "file": "sparrow-http-spans.json"
+    },
+    {
+      "name": "Sparrow.Http.Static",
+      "id": "6716700806259e50",
+      "file": "sparrow-http-static.json"
+    },
+    {
+      "name": "Sparrow.Http.Static.Routes",
+      "id": "985490c5f5af5f7d",
+      "file": "sparrow-http-static-routes.json"
+    },
+    {
+      "name": "Sparrow.Http.Streams",
+      "id": "ec97775526a7ee99",
+      "file": "sparrow-http-streams.json"
+    },
+    {
+      "name": "Sparrow.Http.Websockets",
+      "id": "4a3c9becca28fa4d",
+      "file": "sparrow-http-websockets.json"
+    },
+    {
+      "name": "Sparrow_Http_Config",
+      "id": "2615178eb3f8385a",
+      "file": "sparrow_http_config.json"
+    }
+  ]
+}

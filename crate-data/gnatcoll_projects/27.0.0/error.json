@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "gnatcoll_projects",
+  "version": "27.0.0",
+  "failed_at": "2026-12-25T02:15:10Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}

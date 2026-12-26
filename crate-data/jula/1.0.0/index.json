@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "crate": "jula",
+  "version": "1.0.0",
+  "documented_at": "2026-11-30T02:12:42Z",
+  "description": "JSON Utility Library for Ada 2022",
+  "long_description": "A library to parse and manipulate JSON\n    that offers features of Ada 2022, such as\n    aggregate initialization and idiomatic iteration.\n    Apart from Ada's standard library, this is self-contained:\n    it is not dependent, or part of, any other library.\n",
+  "authors": [
+    "John Perry"
+  ],
+  "licenses": [
+    "CC-BY-SA-3.0"
+  ],
+  "tags": [
+    "json"
+  ],
+  "website": "https://github.com/johnperry-math/jula/",
+  "repository": {
+    "url": "https://github.com/johnperry-math/jula",
+    "host": "github",
+    "commit": "31e502e1f4b0e121e8637d7c6b450e35cc92c199"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Jula",
+      "id": "6e94b281fd92d763",
+      "file": "jula.json"
+    },
+    {
+      "name": "Jula.Arrays",
+      "id": "d6f16d3fa9d49d2b",
+      "file": "jula-arrays.json"
+    },
+    {
+      "name": "Jula.Literals",
+      "id": "f51047739156c41b",
+      "file": "jula-literals.json"
+    },
+    {
+      "name": "Jula.Objects",
+      "id": "8f4636921929539c",
+      "file": "jula-objects.json"
+    },
+    {
+      "name": "Jula.Parsing",
+      "id": "adf3a1d8fa4adb36",
+      "file": "jula-parsing.json"
+    },
+    {
+      "name": "Jula_Config",
+      "id": "d27c42b459477e91",
+      "file": "jula_config.json"
+    }
+  ]
+}

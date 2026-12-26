@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>schild_genet_core — Ada/SPARK Documentation</title>
+  <meta name="description" content="Proved SPARK network parsers/builders (IPv4, ARP, UDP, DHCP, DNS, TCP)">
+  <meta name="keywords" content="Ada, SPARK, Alire, schild_genet_core, spark, networking, parsers, verification, embedded, Schild_Net_Build, Schild_Net_Build_C, Schild_Net_Bytes, Schild_Net_Checksum, Schild_Net_Core, Schild_Net_Core_C, Schild_Net_Frame">
+  <link rel="stylesheet" href="https://alire-project.github.io/docs.ada.dev/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "schild_genet_core",
+"version": "1.0.0",  "description": "Proved SPARK network parsers/builders (IPv4, ARP, UDP, DHCP, DNS, TCP)",
+  "programmingLanguage": ["Ada", "SPARK"],
+  "url": "https://alire-project.github.io/docs.ada.dev/schild_genet_core/",
+  "codeRepository": "https://github.com/Nik0laic4/schild-genet-core"
+  ,"author": [{"@type": "Person", "name": "Aleksandr Irganov"}]
+  ,"license": "GPL-2.0-only"
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a class="site-logo" href="https://alire-project.github.io/docs.ada.dev/">Ada/SPARK Docs</a>
+<ol class="breadcrumb">
+  <li><a href="https://alire-project.github.io/docs.ada.dev/">Registry</a></li>
+  <li><a href="https://alire-project.github.io/docs.ada.dev/c/">Crates</a></li>
+  <li aria-current="page">schild_genet_core</li>
+</ol>
+    </nav>
+  </header>
+
+  <main class="site-main">
+<div class="page-crate">
+
+  <div class="crate-header">
+    <h1>schild_genet_core</h1>
+    <span class="version-tag">1.0.0</span>
+  </div>
+
+  <!-- Version comparison modal -->
+  <div id="compare-modal" class="modal" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Compare Versions</h2>
+        <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="compare-selectors">
+          <div class="compare-select-group">
+            <label for="compare-from">From:</label>
+            <select id="compare-from">
+              <option value="1.0.0">1.0.0</option>
+            </select>
+          </div>
+          <span class="compare-arrow">→</span>
+          <div class="compare-select-group">
+            <label for="compare-to">To:</label>
+            <select id="compare-to">
+              <option value="1.0.0" selected>1.0.0</option>
+            </select>
+          </div>
+          <button id="run-compare" class="btn-primary">Compare</button>
+        </div>
+        <div id="compare-results" class="compare-results">
+          <p class="compare-hint">Select versions and click Compare to see API changes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="crate-description">Proved SPARK network parsers/builders (IPv4, ARP, UDP, DHCP, DNS, TCP)</p>
+
+  <div class="long-description"><p>Proved SPARK 2022 network frame parsers and builders for Ethernet, ARP,<br />
+IPv4, UDP, DHCP, DNS and TCP, with known-answer tests.</p>
+<p>The library provides byte-exact parsers (Parse_Ipv4, Parse_Arp, Parse_Udp,<br />
+Parse_Dhcp_Offer, Parse_Dns_Header, Parse_Tcp, Extract_Dns_A) and their<br />
+builders (Build_Arp, Build_Ipv4, Build_Udp, Build_Dhcp_Discover, Build_Dns_Query,<br />
+Build_Tcp_Frame), plus RFC 1071 checksums and frame classification<br />
+(Is_Broadcast, Is_Multicast, Ether_Type). Every Post is byte-exact and<br />
+checked by gnatprove at SPARK Level 4; round-trip lemmas (Build then Parse)<br />
+are proved for the mirrored protocols.</p>
+<p>Proved at SPARK Level 4 with 382 checks, 0 unproved, on gnatprove 16.2.0.<br />
+Two units are SPARK_Mode =&gt; Off (Schild_Net_Core_C, Schild_Net_Build_C) and<br />
+are trusted assumptions, not proved; their contracts are consumed by the<br />
+proved core. This is not a TCP/IP stack: no socket API, no retransmission,<br />
+no connection management.</p></div>
+
+  <dl class="meta-list">
+    <dt>Authors</dt>
+    <dd>Aleksandr Irganov</dd>
+
+    <dt>License</dt>
+    <dd>GPL-2.0-only</dd>
+
+    <dt>Repository</dt>
+    <dd id="meta-repo"><a href="https://github.com/Nik0laic4/schild-genet-core">https://github.com/Nik0laic4/schild-genet-core</a></dd>
+
+    <dt>Tags</dt>
+    <dd><span class="tag">spark</span><span class="tag">networking</span><span class="tag">parsers</span><span class="tag">verification</span><span class="tag">embedded</span></dd>
+  </dl>
+
+  <section id="deps-section" class="deps-section">
+  </section>
+
+  <section id="units-section" class="units-section">
+    <h2>API Units</h2>
+    <ul class="unit-list">
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_build/">Schild_Net_Build</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_build_c/">Schild_Net_Build_C</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_bytes/">Schild_Net_Bytes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_checksum/">Schild_Net_Checksum</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_core/">Schild_Net_Core</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_core_c/">Schild_Net_Core_C</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/schild_genet_core/1.0.0/schild_net_frame/">Schild_Net_Frame</a>
+      </li>
+    </ul>
+  </section>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Documentation generated by
+      <a href="https://github.com/AdaCore/gnatdoc">gnatdoc</a>
+      from crates in the
+      <a href="https://alire.ada.dev">Alire</a> index.
+      Generated 2026-12-26.
+    </p>
+  </footer>
+
+</body>
+</html>
