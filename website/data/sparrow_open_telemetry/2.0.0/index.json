@@ -1,0 +1,60 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_open_telemetry",
+  "version": "2.0.0",
+  "documented_at": "2026-12-27T02:21:28Z",
+  "description": "Sparrow web stack: trace export to OpenTelemetry collectors",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "opentelemetry",
+    "otlp",
+    "tracing",
+    "http"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "f622a4f2aa9e9a4d612a3c1e67ec55be29bef2a1",
+    "subdir": "sparrow_open_telemetry/"
+  },
+  "dependencies": [
+    {
+      "crate": "sparrow_client",
+      "version": "~2.0.0"
+    },
+    {
+      "crate": "sparrow_core",
+      "version": "~2.0.0"
+    },
+    {
+      "crate": "sparrow_http",
+      "version": "~2.0.0"
+    },
+    {
+      "crate": "sparrow_io",
+      "version": "~2.0.0"
+    },
+    {
+      "crate": "sparrow_json",
+      "version": "~2.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.Open_Telemetry",
+      "id": "c810c4d013126e81",
+      "file": "sparrow-open_telemetry.json"
+    },
+    {
+      "name": "Sparrow_Open_Telemetry_Config",
+      "id": "061c5dce38c58e8d",
+      "file": "sparrow_open_telemetry_config.json"
+    }
+  ]
+}
