@@ -1,0 +1,45 @@
+{
+  "schema_version": "1",
+  "crate": "stablecoin_hot_submit",
+  "version": "0.1.0",
+  "documented_at": "2027-01-01T02:16:01Z",
+  "description": "Submit listings to stablecoin.hot using an API token",
+  "long_description": "Ada client for POST https://stablecoin.hot/api/v1/submit with\n`Authorization: Bearer <token>`. HTTPS goes through the system curl executable.\n\n- Homepage: https://stablecoin.hot\n- Source: https://github.com/payzum-hq/stablecoin-hot-sdks\n",
+  "authors": [
+    "stablecoin.hot"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "stablecoin",
+    "directory",
+    "payments",
+    "submit",
+    "sdk"
+  ],
+  "website": "https://github.com/payzum-hq/stablecoin-hot-sdks",
+  "repository": {
+    "url": "https://github.com/payzum-hq/stablecoin-hot-ada",
+    "host": "github",
+    "commit": "c9cc0e6b1d4d114a3d329137afbbc9d2434c6897"
+  },
+  "dependencies": [
+    {
+      "crate": "curl",
+      "version": "*"
+    }
+  ],
+  "units": [
+    {
+      "name": "Stablecoin_Hot_Submit",
+      "id": "a149da233268b09b",
+      "file": "stablecoin_hot_submit.json"
+    },
+    {
+      "name": "Stablecoin_Hot_Submit_Config",
+      "id": "9441aa29ed4ee240",
+      "file": "stablecoin_hot_submit_config.json"
+    }
+  ]
+}
