@@ -1,0 +1,54 @@
+{
+  "schema_version": "1",
+  "crate": "pico_ada_c10_potentiometer_led",
+  "version": "1.10.0",
+  "documented_at": "2027-01-01T02:16:31Z",
+  "description": "Chapter 10: Potentiometer & LED - soft light, colourful light, rainbow",
+  "long_description": "Chapter 10 - Potentiometer & LED\n\nControl LED brightness and RGB colour with potentiometers on the Raspberry Pi Pico in Ada.\nMaps 12-bit ADC readings through a Percentage fixed-point type so the same value works for both the ADC and the PWM output.\n\nSketches:\n- Soft Light: one pot controlling a single LED\n- Soft Colorful Light: three pots mixing an RGB LED (includes the dead-zone and PWM TOP+1 fixes for true \"off\")\n- Soft Rainbow Light: three pots in HSV driving an 8-NeoPixel ring\n- Bonus Rainbow Wall: three pots in HSV driving an 8x8 NeoPixel grid\n\nChapter 10 - Potentiometer & LED: soft light, colourful light, rainbow Read the full tutorial at\n[](https://pi-ada-tutorial.sourceforge.io/pico_ada_c10_potentiometer_led/), [GNATdoc\ndocumentation](https://pi-ada-tutorial.sourceforge.io/gnatdoc/pico_doc/), [SourceForge\nrepository](https://sourceforge.net/p/pi-ada-tutorial/code/ci/master/tree/pico_ada_c10_potentiometer_led/)\n",
+  "authors": [
+    "Martin Krischik <krischik@users.sourceforge.net>"
+  ],
+  "licenses": [
+    "GPL-3.0-or-later"
+  ],
+  "tags": [
+    "raspberry",
+    "pi",
+    "pico",
+    "rp2040",
+    "tasking",
+    "light-tasking",
+    "ada2022",
+    "embedded"
+  ],
+  "website": "https://pi-ada-tutorial.sourceforge.io/pico_ada_c10_potentiometer_led",
+  "repository": {
+    "url": "https://sourceforge.net/projects/pi-ada-tutorial",
+    "host": "sourceforge"
+  },
+  "dependencies": [
+    {
+      "crate": "embedded_rp2040",
+      "version": "^16.1"
+    },
+    {
+      "crate": "pico_bsp",
+      "version": "^2.2"
+    },
+    {
+      "crate": "pico_xbsp",
+      "version": "^1.10"
+    },
+    {
+      "crate": "rp2040_hal",
+      "version": "^2.7.1"
+    }
+  ],
+  "units": [
+    {
+      "name": "Pico_Ada_C10_Potentiometer_Led_Config",
+      "id": "741c003da077739b",
+      "file": "pico_ada_c10_potentiometer_led_config.json"
+    }
+  ]
+}
