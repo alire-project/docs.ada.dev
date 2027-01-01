@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "cbound_gmp",
+  "version": "1.0.0",
+  "failed_at": "2027-01-01T02:15:26Z",
+  "stage": "locate",
+  "message": "Could not find crate root for cbound_gmp=1.0.0 in /tmp/gnatdoc_s6d69bc1"
+}
