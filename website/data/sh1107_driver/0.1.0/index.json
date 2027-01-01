@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "crate": "sh1107_driver",
+  "version": "0.1.0",
+  "documented_at": "2027-01-01T02:15:55Z",
+  "description": "SPARK-proved hardware-agnostic driver for the SH1107 128x64 OLED display",
+  "authors": [
+    "Vitez Orban-Imreh"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "embedded",
+    "oled",
+    "sh1107",
+    "display",
+    "spark"
+  ],
+  "website": "https://github.com/0ncoming-Storm/sh1107_driver",
+  "repository": {
+    "url": "https://github.com/0ncoming-Storm/sh1107_driver",
+    "host": "github",
+    "commit": "71985c42ed9c1436a4bf95557d52f525f5336185"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "SH1107_Codec",
+      "id": "1e9cbedc34550269",
+      "file": "sh1107_codec.json"
+    },
+    {
+      "name": "SH1107_Driver",
+      "id": "a1768fdbf25c92fc",
+      "file": "sh1107_driver.json"
+    },
+    {
+      "name": "Sh1107_Driver_Config",
+      "id": "8d747241deeb4ce8",
+      "file": "sh1107_driver_config.json"
+    }
+  ]
+}
