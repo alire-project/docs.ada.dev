@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "meadowsweet",
+  "version": "0.2.0",
+  "failed_at": "2027-01-01T02:15:30Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}
