@@ -1,0 +1,94 @@
+{
+  "schema_version": "1",
+  "crate": "shall",
+  "version": "0.1.0",
+  "documented_at": "2027-01-01T02:16:05Z",
+  "description": "Proven building blocks for 'shall' requirements in control software",
+  "long_description": "Ada/SPARK packages for \"shall\" sentences like these ones:\n\n\"If electrical power at a panoramic irradiator is lost for longer than 10 seconds, the sources must automatically return to the shielded position.\" (10 CFR 36.37)\n\n\"All alerters shall provide an audio alarm upon expiration of the timing cycle interval. An alerter on a locomotive that is placed in service for the first time on or after June 10, 2013, shall display a visual indication to the operator at least five seconds prior to an audio alarm.\" (49 CFR 229.140)\n\n\"Visually annunciate until the alarm is manually acknowledged and the alarm condition is cleared; Audibly annunciate until manually acknowledged; Not prevent annunciation of subsequent alarms because of previous alarm acknowledgement\" (46 CFR 62.25-20)\n\nThere is one small package for each: Holds, Deadlines, Heartbeats, Alarms, Levels, Interlocks, Cycling, Voting, Rotation and Slew. All of it is proven with GNATprove 16.2.0. No heap, no exceptions, and you pass the time in. Not certified, and not run on real equipment.\n",
+  "authors": [
+    "Pure State Labs, Inc."
+  ],
+  "licenses": [
+    "Apache-2.0 WITH LLVM-exception"
+  ],
+  "tags": [
+    "spark",
+    "embedded",
+    "requirements",
+    "safety",
+    "monitoring",
+    "debounce",
+    "watchdog",
+    "plc",
+    "control"
+  ],
+  "website": "https://github.com/PureStateLabs/shall",
+  "repository": {
+    "url": "https://github.com/PureStateLabs/shall",
+    "host": "github",
+    "commit": "87f4ec00d536972cb34d2d690d9a59626d92000c"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Shall",
+      "id": "56ee5b508706bf2d",
+      "file": "shall.json"
+    },
+    {
+      "name": "Shall.Alarms",
+      "id": "afeb365d67da73f0",
+      "file": "shall-alarms.json"
+    },
+    {
+      "name": "Shall.Cycling",
+      "id": "4d0d9ec567c40e7d",
+      "file": "shall-cycling.json"
+    },
+    {
+      "name": "Shall.Deadlines",
+      "id": "703dedc1e56a1734",
+      "file": "shall-deadlines.json"
+    },
+    {
+      "name": "Shall.Heartbeats",
+      "id": "a376fe8085bcf7e3",
+      "file": "shall-heartbeats.json"
+    },
+    {
+      "name": "Shall.Holds",
+      "id": "ac021c7599fd0e82",
+      "file": "shall-holds.json"
+    },
+    {
+      "name": "Shall.Interlocks",
+      "id": "8ad5756e509eca03",
+      "file": "shall-interlocks.json"
+    },
+    {
+      "name": "Shall.Levels",
+      "id": "0785fd00b9a07837",
+      "file": "shall-levels.json"
+    },
+    {
+      "name": "Shall.Rotation",
+      "id": "0187d9e4f63456ad",
+      "file": "shall-rotation.json"
+    },
+    {
+      "name": "Shall.Slew",
+      "id": "2c47af130c469f26",
+      "file": "shall-slew.json"
+    },
+    {
+      "name": "Shall.Voting",
+      "id": "0f1fc30734c6dbcb",
+      "file": "shall-voting.json"
+    },
+    {
+      "name": "Shall.Voting.Readings",
+      "id": "b8f1bffc98501414",
+      "file": "shall-voting-readings.json"
+    }
+  ]
+}
