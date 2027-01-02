@@ -1,0 +1,33 @@
+{
+  "schema_version": "1",
+  "crate": "bivouac_resample",
+  "version": "0.1.1",
+  "documented_at": "2026-12-19T02:18:35Z",
+  "description": "Sample-rate converter that degrades gracefully under CPU limits",
+  "authors": [
+    "Lilambd"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "audio",
+    "resampling",
+    "dsp",
+    "embedded",
+    "real-time"
+  ],
+  "website": "https://huggingface.co/datasets/Lilambd/ada-crates",
+  "repository": {
+    "url": "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/bivouac_resample-0.1.1.tgz",
+    "host": "git"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Bivouac_Resample",
+      "id": "4bc32f2230bd2fc8",
+      "file": "bivouac_resample.json"
+    }
+  ]
+}

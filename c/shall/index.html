@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>shall — Ada/SPARK Documentation</title>
+  <meta name="description" content="Proven building blocks for &#39;shall&#39; requirements in control software">
+  <meta name="keywords" content="Ada, SPARK, Alire, shall, spark, embedded, requirements, safety, monitoring, debounce, watchdog, plc, control, Shall">
+  <link rel="stylesheet" href="https://alire-project.github.io/docs.ada.dev/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "shall",
+"version": "0.1.0",  "description": "Proven building blocks for \u0027shall\u0027 requirements in control software",
+  "programmingLanguage": ["Ada", "SPARK"],
+  "url": "https://alire-project.github.io/docs.ada.dev/shall/",
+  "codeRepository": "https://github.com/PureStateLabs/shall"
+  ,"author": [{"@type": "Person", "name": "Pure State Labs, Inc."}]
+  ,"license": "Apache-2.0 WITH LLVM-exception"
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a class="site-logo" href="https://alire-project.github.io/docs.ada.dev/">Ada/SPARK Docs</a>
+<ol class="breadcrumb">
+  <li><a href="https://alire-project.github.io/docs.ada.dev/">Registry</a></li>
+  <li><a href="https://alire-project.github.io/docs.ada.dev/c/">Crates</a></li>
+  <li aria-current="page">shall</li>
+</ol>
+    </nav>
+  </header>
+
+  <main class="site-main">
+<div class="page-crate">
+
+  <div class="crate-header">
+    <h1>shall</h1>
+    <span class="version-tag">0.1.0</span>
+  </div>
+
+  <!-- Version comparison modal -->
+  <div id="compare-modal" class="modal" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Compare Versions</h2>
+        <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="compare-selectors">
+          <div class="compare-select-group">
+            <label for="compare-from">From:</label>
+            <select id="compare-from">
+              <option value="0.1.0">0.1.0</option>
+            </select>
+          </div>
+          <span class="compare-arrow">→</span>
+          <div class="compare-select-group">
+            <label for="compare-to">To:</label>
+            <select id="compare-to">
+              <option value="0.1.0" selected>0.1.0</option>
+            </select>
+          </div>
+          <button id="run-compare" class="btn-primary">Compare</button>
+        </div>
+        <div id="compare-results" class="compare-results">
+          <p class="compare-hint">Select versions and click Compare to see API changes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="crate-description">Proven building blocks for &#39;shall&#39; requirements in control software</p>
+
+  <div class="long-description"><p>Ada/SPARK packages for &ldquo;shall&rdquo; sentences like these ones:</p>
+<p>&ldquo;If electrical power at a panoramic irradiator is lost for longer than 10 seconds, the sources must automatically return to the shielded position.&rdquo; (10 CFR 36.37)</p>
+<p>&ldquo;All alerters shall provide an audio alarm upon expiration of the timing cycle interval. An alerter on a locomotive that is placed in service for the first time on or after June 10, 2013, shall display a visual indication to the operator at least five seconds prior to an audio alarm.&rdquo; (49 CFR 229.140)</p>
+<p>&ldquo;Visually annunciate until the alarm is manually acknowledged and the alarm condition is cleared; Audibly annunciate until manually acknowledged; Not prevent annunciation of subsequent alarms because of previous alarm acknowledgement&rdquo; (46 CFR 62.25-20)</p>
+<p>There is one small package for each: Holds, Deadlines, Heartbeats, Alarms, Levels, Interlocks, Cycling, Voting, Rotation and Slew. All of it is proven with GNATprove 16.2.0. No heap, no exceptions, and you pass the time in. Not certified, and not run on real equipment.</p></div>
+
+  <dl class="meta-list">
+    <dt>Authors</dt>
+    <dd>Pure State Labs, Inc.</dd>
+
+    <dt>License</dt>
+    <dd>Apache-2.0 WITH LLVM-exception</dd>
+
+    <dt>Repository</dt>
+    <dd id="meta-repo"><a href="https://github.com/PureStateLabs/shall">https://github.com/PureStateLabs/shall</a></dd>
+
+    <dt>Tags</dt>
+    <dd><span class="tag">spark</span><span class="tag">embedded</span><span class="tag">requirements</span><span class="tag">safety</span><span class="tag">monitoring</span><span class="tag">debounce</span><span class="tag">watchdog</span><span class="tag">plc</span><span class="tag">control</span></dd>
+  </dl>
+
+  <section id="deps-section" class="deps-section">
+  </section>
+
+  <section id="units-section" class="units-section">
+    <h2>API Units</h2>
+    <ul class="unit-list">
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall/">Shall</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-alarms/">Shall.Alarms</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-cycling/">Shall.Cycling</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-deadlines/">Shall.Deadlines</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-heartbeats/">Shall.Heartbeats</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-holds/">Shall.Holds</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-interlocks/">Shall.Interlocks</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-levels/">Shall.Levels</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-rotation/">Shall.Rotation</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-slew/">Shall.Slew</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-voting/">Shall.Voting</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/shall/0.1.0/shall-voting-readings/">Shall.Voting.Readings</a>
+      </li>
+    </ul>
+  </section>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Documentation generated by
+      <a href="https://github.com/AdaCore/gnatdoc">gnatdoc</a>
+      from crates in the
+      <a href="https://alire.ada.dev">Alire</a> index.
+      Generated 2027-01-02.
+    </p>
+  </footer>
+
+</body>
+</html>

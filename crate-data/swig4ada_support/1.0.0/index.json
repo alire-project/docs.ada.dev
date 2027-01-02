@@ -1,0 +1,65 @@
+{
+  "schema_version": "1",
+  "crate": "swig4ada_support",
+  "version": "1.0.0",
+  "documented_at": "2027-01-01T02:16:21Z",
+  "description": "Provides packages required by bindings produced by the 'swig4ada' tool.",
+  "long_description": "The packages which the specs of a binding that swig4ada generates name in their context:\n\n   - swig                : The types of C and C++ which 'interfaces.C' has not.\n   - swig.Pointers       : Pointers to those types and to the types of C, and arrays of them.\n   - swig.Guards         : A generic guard, which destructs an object of a C++ class when it leaves its scope.\n   - swig.Exceptions     : Tells of the C++ exception which a wrapper has caught.\n   - swig.std_Strings    : The C++ 'std::string'.\n   - swig.wide_Strings   : Reads strings of wide characters, of C and of C++, as strings of Ada.\n   - swig.string_Views   : Reads the characters of a C++ 'std::string_view' as a string of Ada.\n   - swig.cpp_Exceptions : Gives the handler of an exception of C++ what was thrown.\n\n'swig.Exceptions' and 'swig.std_Strings' import functions which a wrapper file of swig4ada defines, so a program\nwhich uses either is linked with such a wrapper.\n\n'swig.cpp_Exceptions', which a binding that is generated with '-cpp-exceptions' needs, is left out unless the\nexternal 'Swig4ada_Support_Cpp_Exceptions' is \"yes\": it needs GNAT 15 or later, where the others need GNAT 12.\n",
+  "authors": [
+    "Rod Kay"
+  ],
+  "licenses": [
+    "ISC"
+  ],
+  "tags": [
+    "binding",
+    "c",
+    "cxx",
+    "swig"
+  ],
+  "website": "https://github.com/charlie5/swig4ada",
+  "repository": {
+    "url": "https://github.com/charlie5/swig4ada",
+    "host": "github",
+    "commit": "89ada2bdd42ceab05bab7db0883c0a5aa026e89d",
+    "subdir": "swig4ada_support/"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Swig",
+      "id": "ccde38c174289c5d",
+      "file": "swig.json"
+    },
+    {
+      "name": "swig.Exceptions",
+      "id": "aa1260c2f4de954d",
+      "file": "swig-exceptions.json"
+    },
+    {
+      "name": "swig.Pointers",
+      "id": "cfb195b39704447d",
+      "file": "swig-pointers.json"
+    },
+    {
+      "name": "swig.std_Strings",
+      "id": "2a53c6e045334161",
+      "file": "swig-std_strings.json"
+    },
+    {
+      "name": "swig.string_Views",
+      "id": "7554e39f5452103a",
+      "file": "swig-string_views.json"
+    },
+    {
+      "name": "swig.wide_Strings",
+      "id": "e01666ed54de1816",
+      "file": "swig-wide_strings.json"
+    },
+    {
+      "name": "swig.wide_Strings.Guards",
+      "id": "a61f447759c34609",
+      "file": "swig-wide_strings-guards.json"
+    }
+  ]
+}

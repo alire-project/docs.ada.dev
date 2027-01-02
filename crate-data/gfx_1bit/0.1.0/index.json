@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "crate": "gfx_1bit",
+  "version": "0.1.0",
+  "documented_at": "2027-01-01T02:15:19Z",
+  "description": "SPARK-proved generic 1-bit graphics primitives",
+  "authors": [
+    "Vitez Orban-Imreh"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "embedded",
+    "graphics",
+    "display",
+    "oled",
+    "spark"
+  ],
+  "website": "https://github.com/0ncoming-Storm/gfx_1bit",
+  "repository": {
+    "url": "https://github.com/0ncoming-Storm/gfx_1bit",
+    "host": "github",
+    "commit": "af96c517a21930715eda17751f57ecd880461306"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Gfx_1bit",
+      "id": "6e7d2f4dbfea599e",
+      "file": "gfx_1bit.json"
+    },
+    {
+      "name": "Gfx_1bit_Config",
+      "id": "636b3e407fa2d3c8",
+      "file": "gfx_1bit_config.json"
+    }
+  ]
+}

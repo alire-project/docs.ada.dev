@@ -1,0 +1,65 @@
+{
+  "schema_version": "1",
+  "crate": "schild_genet_core",
+  "version": "1.0.0",
+  "documented_at": "2026-12-25T02:17:14Z",
+  "description": "Proved SPARK network parsers/builders (IPv4, ARP, UDP, DHCP, DNS, TCP)",
+  "long_description": "Proved SPARK 2022 network frame parsers and builders for Ethernet, ARP,\nIPv4, UDP, DHCP, DNS and TCP, with known-answer tests.\n\nThe library provides byte-exact parsers (Parse_Ipv4, Parse_Arp, Parse_Udp,\nParse_Dhcp_Offer, Parse_Dns_Header, Parse_Tcp, Extract_Dns_A) and their\nbuilders (Build_Arp, Build_Ipv4, Build_Udp, Build_Dhcp_Discover, Build_Dns_Query,\nBuild_Tcp_Frame), plus RFC 1071 checksums and frame classification\n(Is_Broadcast, Is_Multicast, Ether_Type). Every Post is byte-exact and\nchecked by gnatprove at SPARK Level 4; round-trip lemmas (Build then Parse)\nare proved for the mirrored protocols.\n\nProved at SPARK Level 4 with 382 checks, 0 unproved, on gnatprove 16.2.0.\nTwo units are SPARK_Mode => Off (Schild_Net_Core_C, Schild_Net_Build_C) and\nare trusted assumptions, not proved; their contracts are consumed by the\nproved core. This is not a TCP/IP stack: no socket API, no retransmission,\nno connection management.\n",
+  "authors": [
+    "Aleksandr Irganov"
+  ],
+  "licenses": [
+    "GPL-2.0-only"
+  ],
+  "tags": [
+    "spark",
+    "networking",
+    "parsers",
+    "verification",
+    "embedded"
+  ],
+  "website": "https://github.com/Nik0laic4/schild-genet-core",
+  "repository": {
+    "url": "https://github.com/Nik0laic4/schild-genet-core",
+    "host": "github",
+    "commit": "661e3590f0e7d3ecf4499138527da0f0f78b1272"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Schild_Net_Build",
+      "id": "57b9ffcbb30e9bb7",
+      "file": "schild_net_build.json"
+    },
+    {
+      "name": "Schild_Net_Build_C",
+      "id": "d02d39b138e5cca4",
+      "file": "schild_net_build_c.json"
+    },
+    {
+      "name": "Schild_Net_Bytes",
+      "id": "31ea5f112f832d70",
+      "file": "schild_net_bytes.json"
+    },
+    {
+      "name": "Schild_Net_Checksum",
+      "id": "94c9027ec7c5aee7",
+      "file": "schild_net_checksum.json"
+    },
+    {
+      "name": "Schild_Net_Core",
+      "id": "408157f5785b0bc9",
+      "file": "schild_net_core.json"
+    },
+    {
+      "name": "Schild_Net_Core_C",
+      "id": "fe98369b396fb5b4",
+      "file": "schild_net_core_c.json"
+    },
+    {
+      "name": "Schild_Net_Frame",
+      "id": "b33f8b2d3e42a373",
+      "file": "schild_net_frame.json"
+    }
+  ]
+}

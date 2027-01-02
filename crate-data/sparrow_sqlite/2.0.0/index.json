@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_sqlite",
+  "version": "2.0.0",
+  "documented_at": "2026-12-26T02:19:10Z",
+  "description": "Sparrow web stack: thin SQLite binding",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "sqlite",
+    "database",
+    "sql"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "f622a4f2aa9e9a4d612a3c1e67ec55be29bef2a1",
+    "subdir": "sparrow_sqlite/"
+  },
+  "dependencies": [
+    {
+      "crate": "libsqlite3",
+      "version": "*"
+    },
+    {
+      "crate": "sparrow_core",
+      "version": "~2.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.Sqlite",
+      "id": "a7db71df583f1ecd",
+      "file": "sparrow-sqlite.json"
+    },
+    {
+      "name": "Sparrow.Sqlite.Migrations",
+      "id": "953f1812e6a4882b",
+      "file": "sparrow-sqlite-migrations.json"
+    },
+    {
+      "name": "Sparrow.Sqlite.Per_Worker",
+      "id": "354df0e7d1c27fa8",
+      "file": "sparrow-sqlite-per_worker.json"
+    },
+    {
+      "name": "Sparrow_Sqlite_Config",
+      "id": "1163cf0770e79987",
+      "file": "sparrow_sqlite_config.json"
+    }
+  ]
+}

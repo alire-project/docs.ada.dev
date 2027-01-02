@@ -1,0 +1,59 @@
+{
+  "schema_version": "1",
+  "crate": "paymos",
+  "version": "1.0.0",
+  "documented_at": "2026-12-25T02:17:23Z",
+  "description": "Zero-dependency Ada SDK for Paymos crypto payments & webhook signing",
+  "long_description": "Official zero-dependency Ada 2012/2022 SDK for Paymos, a custodial crypto\npayment processor supporting 4 stablecoins (USDT, USDC, USD1, DAI) and\ngold-backed XAUT across 13 mainnet deposit networks (11 withdrawal networks;\nNEAR and SUI are deposit-only).\n\nProvides pure Ada FIPS 180-4 SHA-256, RFC 2104 HMAC-SHA256, RFC 4648 Base64,\nconstant-time byte comparison, canonical Merchant API v1 request signing,\nfail-closed constant-time offline X-Webhook-Signature verification with secret\nrotation, strict Hosted Checkout URL validation, linear-time O(N) secret\nredaction, and the canonical Paymos asset, network, invoice, webhook, and\n45 ISO 4217 fiat currency catalog.\n",
+  "authors": [
+    "Paymos Labs"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "payments",
+    "crypto",
+    "stablecoins",
+    "webhooks",
+    "hmac"
+  ],
+  "website": "https://paymos.io/docs/server-sdks",
+  "repository": {
+    "url": "https://github.com/Paymos-labs/ada-paymos",
+    "host": "github"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Paymos",
+      "id": "790bbe5b88f15604",
+      "file": "paymos.json"
+    },
+    {
+      "name": "Paymos.Catalog",
+      "id": "22885b32b3d2bf4a",
+      "file": "paymos-catalog.json"
+    },
+    {
+      "name": "Paymos.Crypto",
+      "id": "0d87644af6a318ab",
+      "file": "paymos-crypto.json"
+    },
+    {
+      "name": "Paymos.Security",
+      "id": "249b83402e68417c",
+      "file": "paymos-security.json"
+    },
+    {
+      "name": "Paymos.Signing",
+      "id": "e3f51a11c3d6da3c",
+      "file": "paymos-signing.json"
+    },
+    {
+      "name": "Paymos.Webhooks",
+      "id": "ab92839373f842f4",
+      "file": "paymos-webhooks.json"
+    }
+  ]
+}

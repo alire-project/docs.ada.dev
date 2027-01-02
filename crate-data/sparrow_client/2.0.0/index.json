@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "crate": "sparrow_client",
+  "version": "2.0.0",
+  "documented_at": "2026-12-27T02:21:31Z",
+  "description": "Sparrow web stack: outbound HTTP/1.1 and HTTPS",
+  "authors": [
+    "Michael Hardeman"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "http",
+    "https",
+    "client"
+  ],
+  "website": "https://github.com/michael-hardeman/sparrow",
+  "repository": {
+    "url": "https://github.com/michael-hardeman/sparrow",
+    "host": "github",
+    "commit": "f622a4f2aa9e9a4d612a3c1e67ec55be29bef2a1",
+    "subdir": "sparrow_client/"
+  },
+  "dependencies": [
+    {
+      "crate": "sparrow_core",
+      "version": "~2.0.0"
+    },
+    {
+      "crate": "sparrow_crypto",
+      "version": "~2.0.0"
+    },
+    {
+      "crate": "sparrow_io",
+      "version": "~2.0.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "Sparrow.Client",
+      "id": "6cbe76851e9708f1",
+      "file": "sparrow-client.json"
+    },
+    {
+      "name": "Sparrow.Client_Wire",
+      "id": "390eb45d5fc31e50",
+      "file": "sparrow-client_wire.json"
+    },
+    {
+      "name": "Sparrow_Client_Config",
+      "id": "f8b3459d91754a11",
+      "file": "sparrow_client_config.json"
+    }
+  ]
+}

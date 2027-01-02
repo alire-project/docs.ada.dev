@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>amv — Ada/SPARK Documentation</title>
+  <meta name="description" content="Machine vision library in Ada with proved SPARK kernels and a C API">
+  <meta name="keywords" content="Ada, SPARK, Alire, amv, vision, image, imageprocessing, machinevision, blob, caliper, barcode, qrcode, spark, AMV">
+  <link rel="stylesheet" href="https://alire-project.github.io/docs.ada.dev/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "amv",
+"version": "0.2.2",  "description": "Machine vision library in Ada with proved SPARK kernels and a C API",
+  "programmingLanguage": ["Ada", "SPARK"],
+  "url": "https://alire-project.github.io/docs.ada.dev/amv/",
+  "codeRepository": "https://github.com/gomurin0428/AdaMachineVision"
+  ,"author": [{"@type": "Person", "name": "Go Komura"}]
+  ,"license": "PolyForm-Noncommercial-1.0.0 OR custom-commercial"
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a class="site-logo" href="https://alire-project.github.io/docs.ada.dev/">Ada/SPARK Docs</a>
+<ol class="breadcrumb">
+  <li><a href="https://alire-project.github.io/docs.ada.dev/">Registry</a></li>
+  <li><a href="https://alire-project.github.io/docs.ada.dev/c/">Crates</a></li>
+  <li aria-current="page">amv</li>
+</ol>
+    </nav>
+  </header>
+
+  <main class="site-main">
+<div class="page-crate">
+
+  <div class="crate-header">
+    <h1>amv</h1>
+    <span class="version-tag">0.2.2</span>
+  </div>
+
+  <!-- Version comparison modal -->
+  <div id="compare-modal" class="modal" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Compare Versions</h2>
+        <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="compare-selectors">
+          <div class="compare-select-group">
+            <label for="compare-from">From:</label>
+            <select id="compare-from">
+              <option value="0.2.2">0.2.2</option>
+            </select>
+          </div>
+          <span class="compare-arrow">→</span>
+          <div class="compare-select-group">
+            <label for="compare-to">To:</label>
+            <select id="compare-to">
+              <option value="0.2.2" selected>0.2.2</option>
+            </select>
+          </div>
+          <button id="run-compare" class="btn-primary">Compare</button>
+        </div>
+        <div id="compare-results" class="compare-results">
+          <p class="compare-hint">Select versions and click Compare to see API changes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="crate-description">Machine vision library in Ada with proved SPARK kernels and a C API</p>
+
+  <div class="long-description"><p>AdaMachineVision (AMV) is a machine vision library written in Ada 2022. It has<br />
+images with coordinate space trees, shapes and regions, and vision tools: blob<br />
+analysis, calipers, line and circle finding, measuring and fitting, image<br />
+processing, correlation search, geometric pattern location, a code reader<br />
+(linear barcodes, Data Matrix, QR Code), fixtures and calibration.</p>
+<p>The logic is written in SPARK and proved free of run-time errors, and the same<br />
+kernels are the C API (include/amv.h). AMV uses no other library.</p>
+<p>The crate builds the library only. The repository also has examples, a GigE<br />
+Vision camera adapter and a no-code flow editor, which are built apart from it.</p>
+<p>AMV is free for noncommercial use, under the PolyForm Noncommercial License<br />
+1.0.0. Commercial use needs a paid commercial licence: see LICENSING.md.</p></div>
+
+  <dl class="meta-list">
+    <dt>Authors</dt>
+    <dd>Go Komura</dd>
+
+    <dt>License</dt>
+    <dd>PolyForm-Noncommercial-1.0.0 OR custom-commercial</dd>
+
+    <dt>Repository</dt>
+    <dd id="meta-repo"><a href="https://github.com/gomurin0428/AdaMachineVision">https://github.com/gomurin0428/AdaMachineVision</a></dd>
+
+    <dt>Tags</dt>
+    <dd><span class="tag">vision</span><span class="tag">image</span><span class="tag">imageprocessing</span><span class="tag">machinevision</span><span class="tag">blob</span><span class="tag">caliper</span><span class="tag">barcode</span><span class="tag">qrcode</span><span class="tag">spark</span></dd>
+  </dl>
+
+  <section id="deps-section" class="deps-section">
+  </section>
+
+  <section id="units-section" class="units-section">
+    <h2>API Units</h2>
+    <ul class="unit-list">
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv/">AMV</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-blob/">AMV.Blob</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-calib_fix/">AMV.Calib_Fix</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-caliper/">AMV.Caliper</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-caliper-find_circle/">AMV.Caliper.Find_Circle</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-caliper-find_line/">AMV.Caliper.Find_Line</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-code_reader/">AMV.Code_Reader</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-coordinate_spaces/">AMV.Coordinate_Spaces</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-coordinate_spaces-kernel_trees/">AMV.Coordinate_Spaces.Kernel_Trees</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-coordinate_spaces-string_collections/">AMV.Coordinate_Spaces.String_Collections</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-dimensioning/">AMV.Dimensioning</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-dimensioning-create_shapes/">AMV.Dimensioning.Create_Shapes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-dimensioning-fitting/">AMV.Dimensioning.Fitting</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-geometry/">AMV.Geometry</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_file/">AMV.Image_File</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_math/">AMV.Image_Math</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing/">AMV.Image_Processing</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-affine_transform/">AMV.Image_Processing.Affine_Transform</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-copy_region/">AMV.Image_Processing.Copy_Region</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-histogram/">AMV.Image_Processing.Histogram</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-image_convert/">AMV.Image_Processing.Image_Convert</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-ip_one_image/">AMV.Image_Processing.IP_One_Image</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-ip_two_image/">AMV.Image_Processing.IP_Two_Image</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-pixel_map/">AMV.Image_Processing.Pixel_Map</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-polar_unwrap/">AMV.Image_Processing.Polar_Unwrap</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-sharpness/">AMV.Image_Processing.Sharpness</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-image_processing-sobel_edge/">AMV.Image_Processing.Sobel_Edge</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-images/">AMV.Images</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-images-kernel_images/">AMV.Images.Kernel_Images</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels/">AMV.Kernels</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-affine_transform/">AMV.Kernels.Affine_Transform</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-blob/">AMV.Kernels.Blob</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-blob-tree/">AMV.Kernels.Blob.Tree</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-calib_fix/">AMV.Kernels.Calib_Fix</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-caliper/">AMV.Kernels.Caliper</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader/">AMV.Kernels.Code_Reader</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-dark_areas/">AMV.Kernels.Code_Reader.Dark_Areas</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-data_matrix/">AMV.Kernels.Code_Reader.Data_Matrix</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-data_matrix-finder/">AMV.Kernels.Code_Reader.Data_Matrix.Finder</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-qr_code/">AMV.Kernels.Code_Reader.QR_Code</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-qr_code-finder/">AMV.Kernels.Code_Reader.QR_Code.Finder</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-reed_solomon/">AMV.Kernels.Code_Reader.Reed_Solomon</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-code_reader-views/">AMV.Kernels.Code_Reader.Views</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-coordinate_spaces/">AMV.Kernels.Coordinate_Spaces</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-copy_region/">AMV.Kernels.Copy_Region</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-create_shapes/">AMV.Kernels.Create_Shapes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-dimensioning/">AMV.Kernels.Dimensioning</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-dimensioning-fitting/">AMV.Kernels.Dimensioning.Fitting</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-find_circle/">AMV.Kernels.Find_Circle</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-find_line/">AMV.Kernels.Find_Line</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-geometry/">AMV.Kernels.Geometry</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-histogram/">AMV.Kernels.Histogram</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-histogram-region_modes/">AMV.Kernels.Histogram.Region_Modes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-image_convert/">AMV.Kernels.Image_Convert</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-image_file/">AMV.Kernels.Image_File</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-image_math/">AMV.Kernels.Image_Math</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-image_sharpness/">AMV.Kernels.Image_Sharpness</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-images/">AMV.Kernels.Images</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-ip_one_image/">AMV.Kernels.IP_One_Image</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-ip_one_image-region_modes/">AMV.Kernels.IP_One_Image.Region_Modes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-ip_two_image/">AMV.Kernels.IP_Two_Image</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-misc/">AMV.Kernels.Misc</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-ncc_search/">AMV.Kernels.NCC_Search</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-ncc_search-region_modes/">AMV.Kernels.NCC_Search.Region_Modes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-otsu/">AMV.Kernels.Otsu</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-pixel_map/">AMV.Kernels.Pixel_Map</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-polar_unwrap/">AMV.Kernels.Polar_Unwrap</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-regions/">AMV.Kernels.Regions</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-shape_match/">AMV.Kernels.Shape_Match</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-shapes/">AMV.Kernels.Shapes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-sobel_edge/">AMV.Kernels.Sobel_Edge</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-sobel_edge-region_modes/">AMV.Kernels.Sobel_Edge.Region_Modes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-tool_group/">AMV.Kernels.Tool_Group</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-kernels-transforms/">AMV.Kernels.Transforms</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-misc/">AMV.Misc</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-ncc_search/">AMV.NCC_Search</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-regions/">AMV.Regions</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-regions-kernel_regions/">AMV.Regions.Kernel_Regions</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-shape_match/">AMV.Shape_Match</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-shapes/">AMV.Shapes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-shapes-kernel_shapes/">AMV.Shapes.Kernel_Shapes</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-shared_handles/">AMV.Shared_Handles</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-spec/">AMV.Spec</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-spec-image_convert/">AMV.Spec.Image_Convert</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-spec-ip_two_image/">AMV.Spec.IP_Two_Image</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-spec-pixel_map/">AMV.Spec.Pixel_Map</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-tool_block/">AMV.Tool_Block</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-tool_group/">AMV.Tool_Group</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-tools/">AMV.Tools</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/amv/0.2.2/amv-transforms/">AMV.Transforms</a>
+      </li>
+    </ul>
+  </section>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Documentation generated by
+      <a href="https://github.com/AdaCore/gnatdoc">gnatdoc</a>
+      from crates in the
+      <a href="https://alire.ada.dev">Alire</a> index.
+      Generated 2027-01-02.
+    </p>
+  </footer>
+
+</body>
+</html>

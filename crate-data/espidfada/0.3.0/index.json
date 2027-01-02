@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "crate": "espidfada",
+  "version": "0.3.0",
+  "documented_at": "2026-11-30T02:12:51Z",
+  "description": "ESP-IDF/Ada: base types and shared utilities",
+  "long_description": "Base library for Ada bindings to the Espressif IoT Development Framework (ESP-IDF).\n\nProvides common definitions and utilities used by the `espidfada_*` bindings crates:\n- C-compatible types and ESP-IDF error codes;\n- C string handling and conversion between Ada and C strings;\n- error checking that raises `ESPIDF_Error` for unsuccessful ESP-IDF calls;\n- ESP-IDF build integration for generating bindings constants for the current target and configuration.\n\nPeripheral and service bindings are provided by separate crates.\n",
+  "authors": [
+    "Vadim Godunko"
+  ],
+  "licenses": [
+    "Apache-2.0 WITH LLVM-exception"
+  ],
+  "tags": [
+    "a0b",
+    "embedded",
+    "esp",
+    "esp32",
+    "espidf"
+  ],
+  "website": "https://github.com/godunko/espidfada",
+  "repository": {
+    "url": "https://github.com/godunko/espidfada",
+    "host": "github",
+    "commit": "4b7631993a24d7592b4bd24e5d9033ac826bf7fa"
+  },
+  "dependencies": [
+    {
+      "crate": "a0b_base",
+      "version": "^0.6.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "ESPIDF",
+      "id": "59b6020c741b4814",
+      "file": "espidf.json"
+    },
+    {
+      "name": "ESPIDF.C_Strings",
+      "id": "4a37cd82c2a225ae",
+      "file": "espidf-c_strings.json"
+    },
+    {
+      "name": "ESPIDF.Constants",
+      "id": "4b94b4e016604cc0",
+      "file": "espidf-constants.json"
+    },
+    {
+      "name": "ESPIDF.Driver",
+      "id": "41e9ba672eaaf48c",
+      "file": "espidf-driver.json"
+    },
+    {
+      "name": "ESPIDF.HAL",
+      "id": "aa08b16d4e5b43dc",
+      "file": "espidf-hal.json"
+    },
+    {
+      "name": "ESPIDF.SOC",
+      "id": "0b8e0fad29e351cf",
+      "file": "espidf-soc.json"
+    },
+    {
+      "name": "ESPIDF.SOC.Clk_Tree",
+      "id": "58d3211222c3ccdf",
+      "file": "espidf-soc-clk_tree.json"
+    }
+  ]
+}

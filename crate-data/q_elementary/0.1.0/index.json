@@ -1,0 +1,33 @@
+{
+  "schema_version": "1",
+  "crate": "q_elementary",
+  "version": "0.1.0",
+  "documented_at": "2026-12-25T02:17:16Z",
+  "description": "Q16.16 sin, cos, atan2, sqrt, log2, exp2, power; SPARK, FPU-free",
+  "authors": [
+    "Lilambd"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "spark",
+    "fixed-point",
+    "math",
+    "embedded",
+    "trigonometry"
+  ],
+  "website": "https://huggingface.co/datasets/Lilambd/ada-crates",
+  "repository": {
+    "url": "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/q_elementary-0.1.0.tgz",
+    "host": "git"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Q_Elementary",
+      "id": "d59ff312bb31f8b3",
+      "file": "q_elementary.json"
+    }
+  ]
+}

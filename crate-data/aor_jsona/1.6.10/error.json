@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "aor_jsona",
+  "version": "1.6.10",
+  "failed_at": "2027-01-01T02:15:25Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}

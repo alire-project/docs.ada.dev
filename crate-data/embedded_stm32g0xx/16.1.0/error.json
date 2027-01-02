@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "embedded_stm32g0xx",
+  "version": "16.1.0",
+  "failed_at": "2026-12-17T02:16:13Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}

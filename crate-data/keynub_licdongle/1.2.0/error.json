@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "keynub_licdongle",
+  "version": "1.2.0",
+  "failed_at": "2026-12-24T02:16:54Z",
+  "stage": "locate",
+  "message": "Could not find crate root for keynub_licdongle=1.2.0 in /tmp/gnatdoc_94rlxczc"
+}

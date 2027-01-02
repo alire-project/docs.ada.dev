@@ -1,0 +1,41 @@
+{
+  "schema_version": "1",
+  "crate": "espidfada_timer",
+  "version": "0.1.0",
+  "documented_at": "2026-12-02T02:21:35Z",
+  "description": "ESP-IDF/Ada: Timer bindings",
+  "long_description": "Ada bindings for the ESP-IDF Timer component (`esp_timer`).\n",
+  "authors": [
+    "Vadim Godunko"
+  ],
+  "licenses": [
+    "Apache-2.0 WITH LLVM-exception"
+  ],
+  "tags": [
+    "a0b",
+    "embedded",
+    "esp",
+    "esp32",
+    "espidf",
+    "timer"
+  ],
+  "website": "https://github.com/godunko/espidfada_timer",
+  "repository": {
+    "url": "https://github.com/godunko/espidfada_timer",
+    "host": "github",
+    "commit": "9b3d63e56913752e5757b1b074f7c0d9ee879585"
+  },
+  "dependencies": [
+    {
+      "crate": "espidfada",
+      "version": "^0.3.0"
+    }
+  ],
+  "units": [
+    {
+      "name": "ESPIDF.Timer",
+      "id": "c18a4abb95e5d9b0",
+      "file": "espidf-timer.json"
+    }
+  ]
+}

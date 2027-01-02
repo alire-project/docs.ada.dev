@@ -1,0 +1,33 @@
+{
+  "schema_version": "1",
+  "crate": "leap_grid",
+  "version": "0.1.1",
+  "documented_at": "2026-12-19T02:18:40Z",
+  "description": "Equal-area lat/lon cell index (geohash alternative) with radius cover",
+  "authors": [
+    "Lilambd"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "geohash",
+    "geospatial",
+    "gis",
+    "spatial-index",
+    "grid"
+  ],
+  "website": "https://huggingface.co/datasets/Lilambd/ada-crates",
+  "repository": {
+    "url": "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/leap_grid-0.1.1.tgz",
+    "host": "git"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "Leap_Grid",
+      "id": "06cae56c53cd4514",
+      "file": "leap_grid.json"
+    }
+  ]
+}

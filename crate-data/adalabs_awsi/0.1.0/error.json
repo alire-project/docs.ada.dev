@@ -1,0 +1,8 @@
+{
+  "schema_version": "1",
+  "crate": "adalabs_awsi",
+  "version": "0.1.0",
+  "failed_at": "2027-01-01T02:15:43Z",
+  "stage": "gnatdoc",
+  "message": "gnatdoc exited with code 1"
+}

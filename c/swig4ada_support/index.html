@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>swig4ada_support — Ada/SPARK Documentation</title>
+  <meta name="description" content="Provides packages required by bindings produced by the &#39;swig4ada&#39; tool.">
+  <meta name="keywords" content="Ada, SPARK, Alire, swig4ada_support, binding, c, cxx, swig, Swig">
+  <link rel="stylesheet" href="https://alire-project.github.io/docs.ada.dev/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "swig4ada_support",
+"version": "1.0.0",  "description": "Provides packages required by bindings produced by the \u0027swig4ada\u0027 tool.",
+  "programmingLanguage": ["Ada", "SPARK"],
+  "url": "https://alire-project.github.io/docs.ada.dev/swig4ada_support/",
+  "codeRepository": "https://github.com/charlie5/swig4ada"
+  ,"author": [{"@type": "Person", "name": "Rod Kay"}]
+  ,"license": "ISC"
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a class="site-logo" href="https://alire-project.github.io/docs.ada.dev/">Ada/SPARK Docs</a>
+<ol class="breadcrumb">
+  <li><a href="https://alire-project.github.io/docs.ada.dev/">Registry</a></li>
+  <li><a href="https://alire-project.github.io/docs.ada.dev/c/">Crates</a></li>
+  <li aria-current="page">swig4ada_support</li>
+</ol>
+    </nav>
+  </header>
+
+  <main class="site-main">
+<div class="page-crate">
+
+  <div class="crate-header">
+    <h1>swig4ada_support</h1>
+    <span class="version-tag">1.0.0</span>
+  </div>
+
+  <!-- Version comparison modal -->
+  <div id="compare-modal" class="modal" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Compare Versions</h2>
+        <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="compare-selectors">
+          <div class="compare-select-group">
+            <label for="compare-from">From:</label>
+            <select id="compare-from">
+              <option value="1.0.0">1.0.0</option>
+            </select>
+          </div>
+          <span class="compare-arrow">→</span>
+          <div class="compare-select-group">
+            <label for="compare-to">To:</label>
+            <select id="compare-to">
+              <option value="1.0.0" selected>1.0.0</option>
+            </select>
+          </div>
+          <button id="run-compare" class="btn-primary">Compare</button>
+        </div>
+        <div id="compare-results" class="compare-results">
+          <p class="compare-hint">Select versions and click Compare to see API changes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="crate-description">Provides packages required by bindings produced by the &#39;swig4ada&#39; tool.</p>
+
+  <div class="long-description"><p>The packages which the specs of a binding that swig4ada generates name in their context:</p>
+<ul>
+<li>swig                : The types of C and C++ which &lsquo;interfaces.C&rsquo; has not.</li>
+<li>swig.Pointers       : Pointers to those types and to the types of C, and arrays of them.</li>
+<li>swig.Guards         : A generic guard, which destructs an object of a C++ class when it leaves its scope.</li>
+<li>swig.Exceptions     : Tells of the C++ exception which a wrapper has caught.</li>
+<li>swig.std_Strings    : The C++ &lsquo;std::string&rsquo;.</li>
+<li>swig.wide_Strings   : Reads strings of wide characters, of C and of C++, as strings of Ada.</li>
+<li>swig.string_Views   : Reads the characters of a C++ &lsquo;std::string_view&rsquo; as a string of Ada.</li>
+<li>swig.cpp_Exceptions : Gives the handler of an exception of C++ what was thrown.</li>
+</ul>
+<p>&lsquo;swig.Exceptions&rsquo; and &lsquo;swig.std_Strings&rsquo; import functions which a wrapper file of swig4ada defines, so a program<br />
+which uses either is linked with such a wrapper.</p>
+<p>&lsquo;swig.cpp_Exceptions&rsquo;, which a binding that is generated with &lsquo;-cpp-exceptions&rsquo; needs, is left out unless the<br />
+external &lsquo;Swig4ada_Support_Cpp_Exceptions&rsquo; is &ldquo;yes&rdquo;: it needs GNAT 15 or later, where the others need GNAT 12.</p></div>
+
+  <dl class="meta-list">
+    <dt>Authors</dt>
+    <dd>Rod Kay</dd>
+
+    <dt>License</dt>
+    <dd>ISC</dd>
+
+    <dt>Repository</dt>
+    <dd id="meta-repo"><a href="https://github.com/charlie5/swig4ada">https://github.com/charlie5/swig4ada</a></dd>
+
+    <dt>Tags</dt>
+    <dd><span class="tag">binding</span><span class="tag">c</span><span class="tag">cxx</span><span class="tag">swig</span></dd>
+  </dl>
+
+  <section id="deps-section" class="deps-section">
+  </section>
+
+  <section id="units-section" class="units-section">
+    <h2>API Units</h2>
+    <ul class="unit-list">
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig/">Swig</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig-exceptions/">swig.Exceptions</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig-pointers/">swig.Pointers</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig-std_strings/">swig.std_Strings</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig-string_views/">swig.string_Views</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig-wide_strings/">swig.wide_Strings</a>
+      </li>
+      <li>
+        <a href="https://alire-project.github.io/docs.ada.dev/c/swig4ada_support/1.0.0/swig-wide_strings-guards/">swig.wide_Strings.Guards</a>
+      </li>
+    </ul>
+  </section>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Documentation generated by
+      <a href="https://github.com/AdaCore/gnatdoc">gnatdoc</a>
+      from crates in the
+      <a href="https://alire.ada.dev">Alire</a> index.
+      Generated 2027-01-02.
+    </p>
+  </footer>
+
+</body>
+</html>

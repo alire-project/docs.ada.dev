@@ -1,0 +1,33 @@
+{
+  "schema_version": "1",
+  "crate": "iblt",
+  "version": "0.1.0",
+  "documented_at": "2026-12-13T02:20:21Z",
+  "description": "Invertible Bloom lookup table: find set differences, SPARK",
+  "authors": [
+    "Lilambd"
+  ],
+  "licenses": [
+    "MIT"
+  ],
+  "tags": [
+    "iblt",
+    "bloom",
+    "reconciliation",
+    "sync",
+    "spark"
+  ],
+  "website": "https://huggingface.co/datasets/Lilambd/ada-crates",
+  "repository": {
+    "url": "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/iblt-0.1.0.tgz",
+    "host": "git"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "IBLT",
+      "id": "d0281eaf51cb266f",
+      "file": "iblt.json"
+    }
+  ]
+}

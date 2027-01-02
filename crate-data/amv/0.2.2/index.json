@@ -1,0 +1,484 @@
+{
+  "schema_version": "1",
+  "crate": "amv",
+  "version": "0.2.2",
+  "documented_at": "2027-01-01T02:15:41Z",
+  "description": "Machine vision library in Ada with proved SPARK kernels and a C API",
+  "long_description": "AdaMachineVision (AMV) is a machine vision library written in Ada 2022. It has\nimages with coordinate space trees, shapes and regions, and vision tools: blob\nanalysis, calipers, line and circle finding, measuring and fitting, image\nprocessing, correlation search, geometric pattern location, a code reader\n(linear barcodes, Data Matrix, QR Code), fixtures and calibration.\n\nThe logic is written in SPARK and proved free of run-time errors, and the same\nkernels are the C API (include/amv.h). AMV uses no other library.\n\nThe crate builds the library only. The repository also has examples, a GigE\nVision camera adapter and a no-code flow editor, which are built apart from it.\n\nAMV is free for noncommercial use, under the PolyForm Noncommercial License\n1.0.0. Commercial use needs a paid commercial licence: see LICENSING.md.\n",
+  "authors": [
+    "Go Komura"
+  ],
+  "licenses": [
+    "PolyForm-Noncommercial-1.0.0 OR custom-commercial"
+  ],
+  "tags": [
+    "vision",
+    "image",
+    "imageprocessing",
+    "machinevision",
+    "blob",
+    "caliper",
+    "barcode",
+    "qrcode",
+    "spark"
+  ],
+  "website": "https://comcomponent.com/products/ada-machine-vision/",
+  "repository": {
+    "url": "https://github.com/gomurin0428/AdaMachineVision",
+    "host": "github",
+    "commit": "61290a36521a7aa9b754e88cf52ebdd242483a92"
+  },
+  "dependencies": [],
+  "units": [
+    {
+      "name": "AMV",
+      "id": "f0861e9ba7296c91",
+      "file": "amv.json"
+    },
+    {
+      "name": "AMV.Blob",
+      "id": "0024d2c522b458e6",
+      "file": "amv-blob.json"
+    },
+    {
+      "name": "AMV.Calib_Fix",
+      "id": "1f32bd2b839cad24",
+      "file": "amv-calib_fix.json"
+    },
+    {
+      "name": "AMV.Caliper",
+      "id": "5489b2c446ad009b",
+      "file": "amv-caliper.json"
+    },
+    {
+      "name": "AMV.Caliper.Find_Circle",
+      "id": "0270806dde336270",
+      "file": "amv-caliper-find_circle.json"
+    },
+    {
+      "name": "AMV.Caliper.Find_Line",
+      "id": "7c2a95a22dea001c",
+      "file": "amv-caliper-find_line.json"
+    },
+    {
+      "name": "AMV.Code_Reader",
+      "id": "25360cda1bc303d3",
+      "file": "amv-code_reader.json"
+    },
+    {
+      "name": "AMV.Coordinate_Spaces",
+      "id": "e64b060bd6988750",
+      "file": "amv-coordinate_spaces.json"
+    },
+    {
+      "name": "AMV.Coordinate_Spaces.Kernel_Trees",
+      "id": "59215baec8ebe82b",
+      "file": "amv-coordinate_spaces-kernel_trees.json"
+    },
+    {
+      "name": "AMV.Coordinate_Spaces.String_Collections",
+      "id": "f61974e92daa4a95",
+      "file": "amv-coordinate_spaces-string_collections.json"
+    },
+    {
+      "name": "AMV.Dimensioning",
+      "id": "100a1bda142ac322",
+      "file": "amv-dimensioning.json"
+    },
+    {
+      "name": "AMV.Dimensioning.Create_Shapes",
+      "id": "1084a6d20d66bac1",
+      "file": "amv-dimensioning-create_shapes.json"
+    },
+    {
+      "name": "AMV.Dimensioning.Fitting",
+      "id": "0dd7fce4b5183779",
+      "file": "amv-dimensioning-fitting.json"
+    },
+    {
+      "name": "AMV.Geometry",
+      "id": "e39056c961f613a7",
+      "file": "amv-geometry.json"
+    },
+    {
+      "name": "AMV.Image_File",
+      "id": "681089f452552706",
+      "file": "amv-image_file.json"
+    },
+    {
+      "name": "AMV.Image_Math",
+      "id": "affadda398fbbcc4",
+      "file": "amv-image_math.json"
+    },
+    {
+      "name": "AMV.Image_Processing",
+      "id": "4fcb7e397020d251",
+      "file": "amv-image_processing.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Affine_Transform",
+      "id": "93f7a00c39a66be7",
+      "file": "amv-image_processing-affine_transform.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Copy_Region",
+      "id": "b235707ef3526079",
+      "file": "amv-image_processing-copy_region.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Histogram",
+      "id": "de0cb632cbefe56d",
+      "file": "amv-image_processing-histogram.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Image_Convert",
+      "id": "1900164a2ef36e48",
+      "file": "amv-image_processing-image_convert.json"
+    },
+    {
+      "name": "AMV.Image_Processing.IP_One_Image",
+      "id": "a77bcd6193da16f8",
+      "file": "amv-image_processing-ip_one_image.json"
+    },
+    {
+      "name": "AMV.Image_Processing.IP_Two_Image",
+      "id": "86d1c14515e128c2",
+      "file": "amv-image_processing-ip_two_image.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Pixel_Map",
+      "id": "ecf08a5b038930bd",
+      "file": "amv-image_processing-pixel_map.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Polar_Unwrap",
+      "id": "883bfd09e92496ad",
+      "file": "amv-image_processing-polar_unwrap.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Sharpness",
+      "id": "11c99c7ed9b288dc",
+      "file": "amv-image_processing-sharpness.json"
+    },
+    {
+      "name": "AMV.Image_Processing.Sobel_Edge",
+      "id": "dce1ca5da9d0894e",
+      "file": "amv-image_processing-sobel_edge.json"
+    },
+    {
+      "name": "AMV.Images",
+      "id": "cb9c99c6558d3385",
+      "file": "amv-images.json"
+    },
+    {
+      "name": "AMV.Images.Kernel_Images",
+      "id": "2e3b393acf8d07fd",
+      "file": "amv-images-kernel_images.json"
+    },
+    {
+      "name": "AMV.Kernels",
+      "id": "07e626ffbf927cec",
+      "file": "amv-kernels.json"
+    },
+    {
+      "name": "AMV.Kernels.Affine_Transform",
+      "id": "e7539eca0200ebd9",
+      "file": "amv-kernels-affine_transform.json"
+    },
+    {
+      "name": "AMV.Kernels.Blob",
+      "id": "1ec264f33189fafc",
+      "file": "amv-kernels-blob.json"
+    },
+    {
+      "name": "AMV.Kernels.Blob.Tree",
+      "id": "c7377a4208cd5990",
+      "file": "amv-kernels-blob-tree.json"
+    },
+    {
+      "name": "AMV.Kernels.Calib_Fix",
+      "id": "397f1395a3ee4314",
+      "file": "amv-kernels-calib_fix.json"
+    },
+    {
+      "name": "AMV.Kernels.Caliper",
+      "id": "37896f7d09cb8a7e",
+      "file": "amv-kernels-caliper.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader",
+      "id": "51e5fae8fdab23a6",
+      "file": "amv-kernels-code_reader.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.Dark_Areas",
+      "id": "18aaa86df0dfd07f",
+      "file": "amv-kernels-code_reader-dark_areas.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.Data_Matrix",
+      "id": "8f8f01ec7bc38137",
+      "file": "amv-kernels-code_reader-data_matrix.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.Data_Matrix.Finder",
+      "id": "ee5d0fddbd49d036",
+      "file": "amv-kernels-code_reader-data_matrix-finder.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.QR_Code",
+      "id": "98eda1987518d75c",
+      "file": "amv-kernels-code_reader-qr_code.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.QR_Code.Finder",
+      "id": "fc6124a37ffe29e8",
+      "file": "amv-kernels-code_reader-qr_code-finder.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.Reed_Solomon",
+      "id": "a9fd423793882e8e",
+      "file": "amv-kernels-code_reader-reed_solomon.json"
+    },
+    {
+      "name": "AMV.Kernels.Code_Reader.Views",
+      "id": "c2d221fc8cd52181",
+      "file": "amv-kernels-code_reader-views.json"
+    },
+    {
+      "name": "AMV.Kernels.Coordinate_Spaces",
+      "id": "7a663cd4a60ca169",
+      "file": "amv-kernels-coordinate_spaces.json"
+    },
+    {
+      "name": "AMV.Kernels.Copy_Region",
+      "id": "1ce42edbcb8850ea",
+      "file": "amv-kernels-copy_region.json"
+    },
+    {
+      "name": "AMV.Kernels.Create_Shapes",
+      "id": "e6955e19a7647d07",
+      "file": "amv-kernels-create_shapes.json"
+    },
+    {
+      "name": "AMV.Kernels.Dimensioning",
+      "id": "3e6e100bc061f617",
+      "file": "amv-kernels-dimensioning.json"
+    },
+    {
+      "name": "AMV.Kernels.Dimensioning.Fitting",
+      "id": "a77526407665d07b",
+      "file": "amv-kernels-dimensioning-fitting.json"
+    },
+    {
+      "name": "AMV.Kernels.Find_Circle",
+      "id": "5925ae5f835954a6",
+      "file": "amv-kernels-find_circle.json"
+    },
+    {
+      "name": "AMV.Kernels.Find_Line",
+      "id": "5df7ea49da10086a",
+      "file": "amv-kernels-find_line.json"
+    },
+    {
+      "name": "AMV.Kernels.Geometry",
+      "id": "75671aec93eb58eb",
+      "file": "amv-kernels-geometry.json"
+    },
+    {
+      "name": "AMV.Kernels.Histogram",
+      "id": "520826c34324caf7",
+      "file": "amv-kernels-histogram.json"
+    },
+    {
+      "name": "AMV.Kernels.Histogram.Region_Modes",
+      "id": "7623c6061aa6e34c",
+      "file": "amv-kernels-histogram-region_modes.json"
+    },
+    {
+      "name": "AMV.Kernels.Image_Convert",
+      "id": "26825e0b70d788c2",
+      "file": "amv-kernels-image_convert.json"
+    },
+    {
+      "name": "AMV.Kernels.Image_File",
+      "id": "ddd22c65e6f33a5b",
+      "file": "amv-kernels-image_file.json"
+    },
+    {
+      "name": "AMV.Kernels.Image_Math",
+      "id": "5d23a19bfd132696",
+      "file": "amv-kernels-image_math.json"
+    },
+    {
+      "name": "AMV.Kernels.Image_Sharpness",
+      "id": "bbb02f67a598443f",
+      "file": "amv-kernels-image_sharpness.json"
+    },
+    {
+      "name": "AMV.Kernels.Images",
+      "id": "193713cdcb4ce98f",
+      "file": "amv-kernels-images.json"
+    },
+    {
+      "name": "AMV.Kernels.IP_One_Image",
+      "id": "e01250aabba5a02b",
+      "file": "amv-kernels-ip_one_image.json"
+    },
+    {
+      "name": "AMV.Kernels.IP_One_Image.Region_Modes",
+      "id": "6053c3cea81ad093",
+      "file": "amv-kernels-ip_one_image-region_modes.json"
+    },
+    {
+      "name": "AMV.Kernels.IP_Two_Image",
+      "id": "007029a4ad1b3f9b",
+      "file": "amv-kernels-ip_two_image.json"
+    },
+    {
+      "name": "AMV.Kernels.Misc",
+      "id": "9e9cb2209a0fa717",
+      "file": "amv-kernels-misc.json"
+    },
+    {
+      "name": "AMV.Kernels.NCC_Search",
+      "id": "a40c1fd6cccead9a",
+      "file": "amv-kernels-ncc_search.json"
+    },
+    {
+      "name": "AMV.Kernels.NCC_Search.Region_Modes",
+      "id": "4138ef5a3041bea1",
+      "file": "amv-kernels-ncc_search-region_modes.json"
+    },
+    {
+      "name": "AMV.Kernels.Otsu",
+      "id": "129dcb8e27a90962",
+      "file": "amv-kernels-otsu.json"
+    },
+    {
+      "name": "AMV.Kernels.Pixel_Map",
+      "id": "622cc3308ab8c2dd",
+      "file": "amv-kernels-pixel_map.json"
+    },
+    {
+      "name": "AMV.Kernels.Polar_Unwrap",
+      "id": "a40dbafd60d6fc3a",
+      "file": "amv-kernels-polar_unwrap.json"
+    },
+    {
+      "name": "AMV.Kernels.Regions",
+      "id": "f3a32433da65c4a9",
+      "file": "amv-kernels-regions.json"
+    },
+    {
+      "name": "AMV.Kernels.Shape_Match",
+      "id": "59a58a153a1c3be0",
+      "file": "amv-kernels-shape_match.json"
+    },
+    {
+      "name": "AMV.Kernels.Shapes",
+      "id": "201922cf42e96f2c",
+      "file": "amv-kernels-shapes.json"
+    },
+    {
+      "name": "AMV.Kernels.Sobel_Edge",
+      "id": "148b94079bbc9281",
+      "file": "amv-kernels-sobel_edge.json"
+    },
+    {
+      "name": "AMV.Kernels.Sobel_Edge.Region_Modes",
+      "id": "2e095cfbb41b16d8",
+      "file": "amv-kernels-sobel_edge-region_modes.json"
+    },
+    {
+      "name": "AMV.Kernels.Tool_Group",
+      "id": "908151b5985de9b2",
+      "file": "amv-kernels-tool_group.json"
+    },
+    {
+      "name": "AMV.Kernels.Transforms",
+      "id": "8f73625db3516225",
+      "file": "amv-kernels-transforms.json"
+    },
+    {
+      "name": "AMV.Misc",
+      "id": "afd5f295ebd6eb3b",
+      "file": "amv-misc.json"
+    },
+    {
+      "name": "AMV.NCC_Search",
+      "id": "fa0ca2d67b446b34",
+      "file": "amv-ncc_search.json"
+    },
+    {
+      "name": "AMV.Regions",
+      "id": "c1e89914ce440f39",
+      "file": "amv-regions.json"
+    },
+    {
+      "name": "AMV.Regions.Kernel_Regions",
+      "id": "068faee1211bd6ed",
+      "file": "amv-regions-kernel_regions.json"
+    },
+    {
+      "name": "AMV.Shape_Match",
+      "id": "e492e3cf09321948",
+      "file": "amv-shape_match.json"
+    },
+    {
+      "name": "AMV.Shapes",
+      "id": "d86bdbc7fcfb6abf",
+      "file": "amv-shapes.json"
+    },
+    {
+      "name": "AMV.Shapes.Kernel_Shapes",
+      "id": "10be89e7ba045873",
+      "file": "amv-shapes-kernel_shapes.json"
+    },
+    {
+      "name": "AMV.Shared_Handles",
+      "id": "b8abd1b91ce77e59",
+      "file": "amv-shared_handles.json"
+    },
+    {
+      "name": "AMV.Spec",
+      "id": "5a044e935f936575",
+      "file": "amv-spec.json"
+    },
+    {
+      "name": "AMV.Spec.Image_Convert",
+      "id": "06aabe1e868a0fd3",
+      "file": "amv-spec-image_convert.json"
+    },
+    {
+      "name": "AMV.Spec.IP_Two_Image",
+      "id": "466927ba85eb0598",
+      "file": "amv-spec-ip_two_image.json"
+    },
+    {
+      "name": "AMV.Spec.Pixel_Map",
+      "id": "3173550ad23b1f15",
+      "file": "amv-spec-pixel_map.json"
+    },
+    {
+      "name": "AMV.Tool_Block",
+      "id": "c86e2a139576aac7",
+      "file": "amv-tool_block.json"
+    },
+    {
+      "name": "AMV.Tool_Group",
+      "id": "304b1604af6891a1",
+      "file": "amv-tool_group.json"
+    },
+    {
+      "name": "AMV.Tools",
+      "id": "361b48c72e67383d",
+      "file": "amv-tools.json"
+    },
+    {
+      "name": "AMV.Transforms",
+      "id": "f9416625aa5f7f67",
+      "file": "amv-transforms.json"
+    }
+  ]
+}
